@@ -19,7 +19,7 @@ public class Circle3 {
 	}
 
 	public Circle3(String color) {
-		this(color, 1.0);
+		this(color, 1.0); // 생성자 먼저 만들어야함
 		this.color = "blue";
 //		this.color = color;
 //		this.radius = 1.0;

@@ -9,7 +9,7 @@ public class Circle {
 //		radius = 10.0; // v1.0
 //	}
 
-	public Circle(double radius) {
+	public Circle(int i) {
 		if (radius > 0) {
 			this.radius = radius;
 		}
