@@ -1,4 +1,4 @@
-package Exercise;
+package exercise;
 
 public class Account {
 	// 비즈니스 도메인의 비즈니스 로직, 룰 정의되어있어야함.

@@ -1,4 +1,4 @@
-package Exercise;
+package exercise;
 
 public class Circle {
 	// 예제 : Circle instance를 만들때마다 빨간색의 크기가 100인 circle이 1개 생성되었습니다.

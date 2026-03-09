@@ -1,4 +1,4 @@
-package Exercise;
+package exercise06;
 
 public class Circle_pro1 {
 
@@ -23,7 +23,7 @@ class Circle1 { // 부모
 class ColoredCircle extends Circle1 { // 자식
 	public ColoredCircle(int radius, String color) {
 		super(radius);
-		System.out.println("반지름이" + radius + "인" + color + "원이다.");
+		System.out.println("반지름이 " + radius + "인 " + color + "원이다.");
 	}
 
 }
