@@ -3,7 +3,6 @@ package exercise06;
 public class PhoneTest {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
 		Phone[] phones = { new Phone("황진이"), new Telephone("길동이", "내일"), new Smartphone("민국이", "갤러그") };
 		for (Phone p : phones) {
 			if (p instanceof Smartphone smartphone) {
@@ -14,8 +13,8 @@ public class PhoneTest {
 				telephone.autoAnswering();
 			}
 
-			else if (p instanceof Phone phone) {
-				phone.talk();
+			else {
+				p.talk();
 			}
 		}
 	}
@@ -38,7 +37,6 @@ class Phone { // 부모
 	public void setOwner(String owner) {
 		this.owner = owner;
 	}
-
 	// 메서드
 	void talk() {
 		System.out.println(getOwner() + "가 통화중");
