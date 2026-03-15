@@ -10,7 +10,6 @@ public class Ex4 {
                     .sorted()
                     .findFirst()
                     .ifPresent(System.out::println);
-
             
             
         }
